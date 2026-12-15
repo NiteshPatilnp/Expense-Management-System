@@ -1,0 +1,83 @@
+2026-12-10 13:22:50,452 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-10 13:22:50,584 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-10 13:24:53,410 - db_helper - INFO - fetch_expense_for_date called with 2024-09-30
+2026-12-10 13:24:53,467 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-10 13:27:34,337 - db_helper - INFO - fetch_expense_for_date called with 2024-09-30
+2026-12-10 13:27:34,396 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-10 13:42:01,244 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-10 13:42:56,220 - db_helper - INFO - delete_expense_for_date called with 2024-08-28
+2026-12-10 13:42:56,245 - db_helper - INFO - insert_expense called with date: 2024-08-28, amount: 25.0, category: Shopping, notes: Bought cards
+2026-12-12 16:22:35,495 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-12 16:23:39,271 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-12 16:24:53,802 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-12 16:25:58,587 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-12 16:26:10,202 - db_helper - INFO - fetch_expense_for_date called with 2024-08-15
+2026-12-12 16:30:04,951 - db_helper - INFO - fetch_expense_for_date called with 2024-08-15
+2026-12-12 16:45:59,809 - db_helper - INFO - fetch_expense_for_date called with 2024-08-15
+2026-12-12 16:47:52,620 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-12 16:49:18,850 - db_helper - INFO - fetch_expense_for_date called with 2024-08-02
+2026-12-12 16:49:42,694 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-12 17:45:57,590 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-12 18:35:56,374 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-12 18:37:07,647 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:21:01,232 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:32:33,240 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:33:53,777 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:35:48,036 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:39:17,137 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:45:53,755 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:48:16,029 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:49:55,610 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:51:08,231 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:52:37,440 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 15:53:14,227 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 15:53:27,397 - db_helper - INFO - fetch_expense_for_date called with 2024-08-02
+2026-12-14 15:54:13,779 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 15:58:12,822 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 16:04:43,583 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 16:06:10,308 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 16:06:12,405 - db_helper - INFO - delete_expense_for_date called with 2024-08-07
+2026-12-14 16:06:12,421 - db_helper - INFO - insert_expense called with date: 2024-08-07, amount: 20.0, category: Shopping, notes: Bought coconut
+2026-12-14 16:06:12,446 - db_helper - INFO - insert_expense called with date: 2024-08-07, amount: 10.0, category: Shopping, notes: Bought oil
+2026-12-14 16:06:12,463 - db_helper - INFO - insert_expense called with date: 2024-08-07, amount: 5.0, category: Food, notes: Donut
+2026-12-14 16:07:46,652 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 16:07:52,615 - db_helper - INFO - fetch_expense_for_date called with 2024-08-02
+2026-12-14 16:07:58,197 - db_helper - INFO - fetch_expense_for_date called with 2024-08-13
+2026-12-14 16:08:03,191 - db_helper - INFO - fetch_expense_for_date called with 2024-08-15
+2026-12-14 16:08:10,859 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 16:35:03,004 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 16:47:10,992 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:19:42,148 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:21:36,161 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:27:08,085 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:27:14,366 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:27:16,450 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:32:19,733 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:32:23,559 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:32:25,636 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:32:48,031 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:32:51,317 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:32:53,386 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:38:32,452 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-14 17:38:38,725 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:38:40,810 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:39:38,032 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:39:41,303 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:39:43,376 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:40:33,203 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:40:36,524 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:40:38,611 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:42:37,237 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:42:40,707 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:42:42,784 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:47:25,136 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:47:27,213 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-14 17:53:29,629 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:53:32,899 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-14 17:53:34,981 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-15 11:49:52,860 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-15 11:50:15,243 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-15 11:50:17,320 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2026-12-15 11:50:34,916 - db_helper - INFO - fetch_expense_for_date called with 2024-08-01
+2026-12-15 11:50:43,339 - db_helper - INFO - fetch_expense_for_date called with 2024-08-07
+2026-12-15 11:50:48,786 - db_helper - INFO - fetch_expense_for_date called with 2024-08-02

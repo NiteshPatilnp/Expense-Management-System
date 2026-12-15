@@ -22,22 +22,25 @@ The application follows a frontend-backend architecture, where the Streamlit int
 
 ## 📂 Project Structure
 
-```text
-Project_Expense_Tracking/
+Expense-Management-System/
+│
+├── backend/
+│   └── ...
 │
 ├── frontend/
-│   └── app.py                 # Streamlit frontend application
+│   ├── add_update_ui.py
+│   ├── analytics_ui.py
+│   └── app.py
 │
-├── db_helper.py               # Database connection and query operations
+├── tests/
+│   ├── backend/
+│   │   └── test_db_helper.py
+│   ├── frontend/
+│   └── conftest.py
 │
-├── server.py                  # FastAPI backend
-│
-├── requirements.txt           # Project dependencies
-│
-└── README.md                  # Project documentation
-```
-
-*Note: Adjust the backend filename and include any additional files or folders present in your actual project.*
+├── .gitignore
+├── requirements.txt
+└── README.md
 
 ## ⚙️ Installation and Setup
 

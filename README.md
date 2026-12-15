@@ -22,6 +22,8 @@ The application follows a frontend-backend architecture, where the Streamlit int
 
 ## 📂 Project Structure
 
+```
+
 Expense-Management-System/
 │
 ├── backend/
@@ -35,12 +37,16 @@ Expense-Management-System/
 ├── tests/
 │   ├── backend/
 │   │   └── test_db_helper.py
+│   │
 │   ├── frontend/
+│   │
 │   └── conftest.py
 │
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+
+```
 
 ## ⚙️ Installation and Setup
 
